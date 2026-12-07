@@ -54,7 +54,7 @@ export const projects = [
     title: "Cache Proxy Server",
     description:
       "CLI tool that starts a caching proxy server, it will forward requests to the actual server and cache the responses. If the same request is made again, it will return the cached response instead of forwarding the request to the server.",
-    techStack: ["Node", "Axios", "Tailwind CSS", "Redux Toolkit", "Vitest"],
+    techStack: ["Node", "Axios"],
     githubUrl: "https://github.com/Ata-Ul-Hai/cacheProxyServer",
     liveUrl: null,
     period: "Jun 2026",
